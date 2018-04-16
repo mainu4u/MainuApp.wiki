@@ -1,4 +1,4 @@
-La App de MainU hace uso de una serie de librerías/módulos:
+La App hace uso de una serie de librerías/módulos:
 ```
     //Recycler view
     implementation 'com.android.support:preference-v7:27.1.1'
