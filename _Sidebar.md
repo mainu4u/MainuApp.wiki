@@ -3,7 +3,7 @@
 </p>
 
 ***
-- [**Home**](https://github.com/Gozaita/MainuApp/wiki)
-- [**Dependencias**](https://github.com/Gozaita/MainuApp/wiki/Dependencias)
-- [**Acceso a la API**](https://github.com/Gozaita/MainuAPI/wiki/Acceso-a-la-API)
+- [**Home**](https://github.com/mainu4u/MainuApp/wiki)
+- [**Dependencias**](https://github.com/mainu4u/MainuApp/wiki/Dependencias)
+- [**Acceso a la API** (MainuAPI)](https://github.com/mainu4u/MainuAPI/wiki/Acceso-a-la-API)
 
